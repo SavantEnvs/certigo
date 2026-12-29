@@ -1,0 +1,9 @@
+project: savantenvs/certigo
+target: readcerts_pkcs12
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/readcerts_pkcs12/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_readcerts_pkcs12
+    libfuzzer: true
+    timeout: 5
